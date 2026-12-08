@@ -1,3 +1,4 @@
+Mobile version of this will be out soon
 Steps to install 
 git clone https://github.com/Annyx-01/Koanyx-NUML-QEC-Autofiller.git in your repective terminla
 You should end up with a folder that contains manifest.json directly inside it. That folder is what you load in the browser.
