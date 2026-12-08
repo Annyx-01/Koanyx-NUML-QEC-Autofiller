@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Koanyx NUML QEC Autofiller",
+  "version": "2.0",
+  "description": "Koanyx NUML QEC Autofiller: fills the NUML teacher-evaluation / QEC surveys (best rating + comments). Works only on the NUML student portal. No network access, no data collection.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://v2portals.numl.edu.pk/StudentPortal/*",
+        "https://v2portals.numl.edu.pk/studentportal/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; base-uri 'none'"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Koanyx NUML QEC Autofiller",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "homepage_url": "https://github.com/Annyx-01",
+  "author": "Annyx-01"
+}
